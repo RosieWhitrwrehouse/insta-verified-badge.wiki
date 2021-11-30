@@ -1,7 +1,7 @@
 **## ### Instagram free verified badge generator [IG blue tick] hacks:**
 
 
-**CLICK HERE >>>>>>> [https://rebrand.ly/verified-badge](https://rebrand.ly/verified-badge)**
+**CLICK HERE >>>>>>> [https://gamedips.com/insta-badge](https://gamedips.com/insta-badge)**
 
 Instagram Verified Badge Generator Ensure you are completely accurate and truthful in most stages of the Instagram verification
 process. Use your real name and choose an accurate category for the account. Most critical, make use of a real document—with no changes or alterations—to prove your identity.
